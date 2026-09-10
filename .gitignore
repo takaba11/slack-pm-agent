@@ -1,0 +1,15 @@
+# Local secrets and runtime state
+.env
+.env.*
+!.env.example
+data/*
+!data/.gitkeep
+
+# Python and test artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
